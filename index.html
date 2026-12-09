@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Cue</title>
+<meta name="description" content="Show cues for a solo performer: one remote click plays your audio and sets your lights.">
+<meta name="theme-color" content="#08070a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Cue">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<header class="top">
+  <div class="brand">
+    <svg class="bulb" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="11" r="6.5"/><path d="M13 17.5h6M14 20h4M16 20v9M11 29h10"/></svg>
+    <span class="wordmark">Cue</span>
+  </div>
+  <button class="pill" id="lightsPill" type="button" aria-label="Lights status"><span class="dot"></span><span id="lightsText">Lights</span></button>
+</header>
+<main id="view" tabindex="-1"></main>
+<nav class="tabs" aria-label="Sections">
+  <button type="button" data-tab="show"><svg viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z"/></svg><span>Show</span></button>
+  <button type="button" data-tab="cues"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span>Cues</span></button>
+  <button type="button" data-tab="audio"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Audio</span></button>
+  <button type="button" data-tab="looks"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9.5 15h5M10 18h4M12 18v3"/></svg><span>Looks</span></button>
+  <button type="button" data-tab="setup"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg><span>Setup</span></button>
+</nav>
+<div id="sheet" class="sheet" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="keyflash" aria-hidden="true"></div>
+<script src="app.js"></script>
+</body>
+</html>
