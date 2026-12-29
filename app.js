@@ -3,7 +3,7 @@
    Audio stays on the phone (IndexedDB). Lights go to the Cue Lights box (ESP32) over its own Wi-Fi. */
 'use strict';
 (function(){
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const $ = (s, el) => (el || document).querySelector(s);
 const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
